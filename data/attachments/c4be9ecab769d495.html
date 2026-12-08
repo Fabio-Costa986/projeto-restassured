@@ -1,0 +1,32 @@
+<div>POST to https://serverest.dev/produtos</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;nome&quot;: &quot;Durable Wool Shirt 5193&quot;,
+    &quot;preco&quot;: 72,
+    &quot;descricao&quot;: &quot;Ad incidunt dolorem.&quot;,
+    &quot;quantidade&quot;: 168
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im1hcmlhY2xhcmEuZGFhbGRlaWFAZ21haWwuY29tIiwicGFzc3dvcmQiOiJTZW5oYUAxMjMiLCJpYXQiOjE3OTY3NTI3NTUsImV4cCI6MTc5Njc1MzM1NX0.oupC8LIxdnb1-xZoSa1Q41Xz9QAieK19XJ2QzOozgaY</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://serverest.dev/produtos&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im1hcmlhY2xhcmEuZGFhbGRlaWFAZ21haWwuY29tIiwicGFzc3dvcmQiOiJTZW5oYUAxMjMiLCJpYXQiOjE3OTY3NTI3NTUsImV4cCI6MTc5Njc1MzM1NX0.oupC8LIxdnb1-xZoSa1Q41Xz9QAieK19XJ2QzOozgaY&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;nome&quot;: &quot;Durable Wool Shirt 5193&quot;,
+    &quot;preco&quot;: 72,
+    &quot;descricao&quot;: &quot;Ad incidunt dolorem.&quot;,
+    &quot;quantidade&quot;: 168
+}&#39;
+    </div>
+
