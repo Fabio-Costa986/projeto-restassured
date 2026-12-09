@@ -1,0 +1,32 @@
+<div>POST to https://serverest.dev/produtos</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;nome&quot;: &quot;Gorgeous Paper Hat 0279&quot;,
+    &quot;preco&quot;: 3315,
+    &quot;descricao&quot;: &quot;In quasi earum debitis quis.&quot;,
+    &quot;quantidade&quot;: 112
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImZyYW5jaXNjby5vdXJpcXVlc0Bib2wuY29tLmJyIiwicGFzc3dvcmQiOiJTZW5oYUAxMjMiLCJpYXQiOjE3OTY4NDgwNDEsImV4cCI6MTc5Njg0ODY0MX0.3ESA5KQpjP-ixR8UdHd_r9iolPBykK1opV1f6KdD4F4</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://serverest.dev/produtos&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImZyYW5jaXNjby5vdXJpcXVlc0Bib2wuY29tLmJyIiwicGFzc3dvcmQiOiJTZW5oYUAxMjMiLCJpYXQiOjE3OTY4NDgwNDEsImV4cCI6MTc5Njg0ODY0MX0.3ESA5KQpjP-ixR8UdHd_r9iolPBykK1opV1f6KdD4F4&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;nome&quot;: &quot;Gorgeous Paper Hat 0279&quot;,
+    &quot;preco&quot;: 3315,
+    &quot;descricao&quot;: &quot;In quasi earum debitis quis.&quot;,
+    &quot;quantidade&quot;: 112
+}&#39;
+    </div>
+
