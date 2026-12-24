@@ -1,0 +1,32 @@
+<div>POST to https://serverest.dev/produtos</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;nome&quot;: &quot;Small Copper Shirt 2772&quot;,
+    &quot;preco&quot;: 3658,
+    &quot;descricao&quot;: &quot;Minima corrupti quos sit.&quot;,
+    &quot;quantidade&quot;: 118
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im1hcmlhaXNpcy5zaWx2YUBib2wuY29tLmJyIiwicGFzc3dvcmQiOiJTZW5oYUAxMjMiLCJpYXQiOjE3OTgxMTk0MDEsImV4cCI6MTc5ODEyMDAwMX0.8mek_h4nYIKM9Asx5tUBUnVj-NNykU_YAQrCnpGuAXI</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://serverest.dev/produtos&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im1hcmlhaXNpcy5zaWx2YUBib2wuY29tLmJyIiwicGFzc3dvcmQiOiJTZW5oYUAxMjMiLCJpYXQiOjE3OTgxMTk0MDEsImV4cCI6MTc5ODEyMDAwMX0.8mek_h4nYIKM9Asx5tUBUnVj-NNykU_YAQrCnpGuAXI&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;nome&quot;: &quot;Small Copper Shirt 2772&quot;,
+    &quot;preco&quot;: 3658,
+    &quot;descricao&quot;: &quot;Minima corrupti quos sit.&quot;,
+    &quot;quantidade&quot;: 118
+}&#39;
+    </div>
+
